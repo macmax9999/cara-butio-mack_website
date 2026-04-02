@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.background{
+    background-image: url(image/dogbackground.jpg);
+    background-size: cover;
+}
+.navbar{
+    background-color: rgb(56, 72, 73);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    height: 200px;
+}
+.logo{
+    border-radius: 50%;
+    height: 90px;   
+    width: 90px;
+}
+h1{
+    font-family: Arial, sans-serif;
+}
+.cat {
+    border-radius: 5px;
+    height: 300px;
+    width: 300px;
+    float: center;
+    box-shadow: 0 10px 20px rgba(17, 17, 17, 0.945);
+}
+/*  cats name */
+h2{
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+}
+/*  cats description */
+p{
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    text-align: justify;
+    font-family: Arial, sans-serif;
+    top: 0;
+    padding: 50px;
+    
+}
+.row{
+    display: table-row;
+    border-radius: 2%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.945);
+}
+/*  cell */
+.cell{
+    font-size: 30px;
+    color: aliceblue;
+    text-align: center;
+    display: table-cell;
+    border: 1px ;
+    padding: 50px;
+    border-radius: 2%;
+    font-family: Arial, sans-serif;
+    
+}
+.nav-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: green; 
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+}
+

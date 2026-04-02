@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.navbar{
+    background-color: rgb(56, 72, 73);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    height: 200px;
+}
+.logo{
+    border-radius: 50%;
+    height: 90px;   
+    width: 90px;
+}
+.body{
+    background-image: url(image/playfulcats.jpg);
+    background-size: cover;
+}
+.title{
+    
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    font-size: 50px;
+}
+.paragraph{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    font-size: 30px;
+    
+}
+.image:hover,.image2:hover,.image3:hover, .image4:hover, .image5:hover, .image6:hover{
+    box-shadow: 0 10px 20px rgba(17, 17, 17, 0.945);
+    transition: box-shadow 0.8s ease-in-out;
+    background-color: rgb(233, 232, 162);
+}
+.displaylfex{
+    display: flex;
+    justify-content: center;
+    
+}
+.image{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    display: table-cell;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 3px;
+}
+.displaylfex2{
+    padding: 200px;
+      
+}
+.image2{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 3px;
+    display: inline-block
+    
+}
+.image3{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 3px;
+    float: right;
+}
+.image4{height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    display: table-cell;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 3px;
+    
+}
+.navbar .nav-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: green; 
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+}
+ 

@@ -1,0 +1,103 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.info{
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 60px 5%;
+}
+.infos{
+    border: 5px solid #eee;
+    padding: 30px;
+    border-radius: 10px;
+    width: 500px;
+    text-align: center;
+    transition: transform 0.5s ease-in-out;
+}
+.infos h3{
+     font-size: 3rem;
+    color: black;
+    margin-bottom: 15px;
+}
+.infos p{
+     color: black ;
+    margin-bottom: 25px;
+}
+.infos :hover{
+    border: 1px solid #eee;
+    padding: 30px;
+    box-shadow: -6px 1px 33px 18px rgba(77,204,64,0.55);
+    -webkit-box-shadow: -6px 1px 33px 18px rgba(77,204,64,0.55);
+    -moz-box-shadow: -6px 1px 33px 18px rgba(77,204,64,0.55);
+    border-radius: 10px;
+    width: 500px;
+    text-align: center;
+    transition: transform 0.5s ease-in-out;
+    justify-content: space-around;
+}
+footer {
+    background-color: #2c3e50;
+    width: 4400px;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    margin-top: 40px;
+    border-top: 3px solid pink;
+}
+
+.footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+.footer-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.footer-logo:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.footer-text {
+    font-size: 16px;
+    color: #ecf0f1;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: green; 
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+}
+
+
+.navbar .nav-link:hover {
+    background-color:blue;
+    transform: scale(1.1); 
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); 
+}
+
+
+.navbar .nav-link.active {
+    background-color: blue; 
+}

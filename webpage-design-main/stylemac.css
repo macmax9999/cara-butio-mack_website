@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.navbar{
+    background-color: rgb(56, 72, 73);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    height: 200px;
+}
+.logo{
+    border-radius: 50%;
+    height: 90px;   
+    width: 90px;
+}
+.dogcat{
+    background-image: url(image/dogcat.jpg);
+    background-size: cover;
+}
+.middle{
+    
+    height: 500px;
+    padding: 30px;
+}
+.paw{
+    height: 300px;
+    width: 300px;
+
+}
+.animal-container{
+    justify-content: center;
+    display: flex;
+    background: none;
+    padding: none;
+    height: none;
+    bottom: 100;
+}
+.box{
+    height: 100px;
+    width: 150px;
+    display: inline-block;
+    background: rgb(137, 223, 223);
+    color: rgb(0, 0, 0);
+    padding:  20px;
+    margin: 5px;
+    text-align: center;
+    box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.945);
+    transition: background-color 0.8s ease-in-out;
+    border-radius: 10px;
+}
+.box:hover{
+    background-color: rgb(214, 214, 214);
+}
+
+
+.body{
+    font-family: 'Roboto', sans-serif;
+}
+.nav-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: green; 
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+}
